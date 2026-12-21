@@ -30,4 +30,4 @@ Run the portable suite with:
 This workspace currently has one-session NSE/BSE SBI EOD examples and retained source samples, but no production exchange calendar versions, no approved complete current mainboard universe, and no normalized financial history. NSE ordinary-equity classification and BSE current mainboard/ordinary-equity evidence remain unresolved. In that state the app shows data and blockers but runs no discovery engine against unqualified securities.
 
 The product architecture and current milestone status are maintained in [docs/PROJECT_STATE.md](docs/PROJECT_STATE.md) and [docs/MILESTONE_TRACKER.md](docs/MILESTONE_TRACKER.md).
-<!-- Test commit for Greptile review -->
+<!-- Test commit for Greptile review -->  mmmm
